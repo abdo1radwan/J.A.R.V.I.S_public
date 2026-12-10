@@ -36,5 +36,5 @@
 
 1. **Clone the repository:**
    ```bash
-   git clone <your-repo-url>
-   cd <your-repo-folder>
+   git clone https://github.com/abdo1radwan/J.A.R.V.I.S_public.git
+   cd J.A.R.V.I.S_public
