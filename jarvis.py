@@ -39,6 +39,8 @@ from PyQt6.QtWidgets import (
     QFrame,
 )
 
+
+#if anything goes wrong google ai studio would be your best friend
 # ------------- custom external tools-----------------
 
 # i didn't include all the tools because the have personal info and i don't have time to edit it all
